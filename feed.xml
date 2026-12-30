@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>行业雷达</title>
+    <link>https://sage-carbon.github.io/podcast/</link>
+    <atom:link href="https://sage-carbon.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-cn</language>
+    <copyright>© 2026 Sage</copyright>
+    <description><![CDATA[每 3 天为你扫一遍全球全行业热点——均衡覆盖科技与 AI、商业与互联网、消费与零售、金融与宏观、医疗与生命科学、能源与制造六大领域。融合 X 平台权威一手信号与海内外主流媒体报道，用轻松口语化的双人对谈，几分钟帮你看清跨行业主线。]]></description>
+    <itunes:subtitle>每 3 天扫一遍全球全行业热点 · 双人对谈</itunes:subtitle>
+    <itunes:author>Sage</itunes:author>
+    <itunes:summary><![CDATA[每 3 天为你扫一遍全球全行业热点——均衡覆盖科技与 AI、商业与互联网、消费与零售、金融与宏观、医疗与生命科学、能源与制造六大领域。融合 X 平台权威一手信号与海内外主流媒体报道，用轻松口语化的双人对谈，几分钟帮你看清跨行业主线。]]></itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>Sage</itunes:name>
+      <itunes:email>sage.shanqi@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://sage-carbon.github.io/podcast/cover.jpg"/>
+    <image>
+      <url>https://sage-carbon.github.io/podcast/cover.jpg</url>
+      <title>行业雷达</title>
+      <link>https://sage-carbon.github.io/podcast/</link>
+    </image>
+    <itunes:category text="Business">
+      <itunes:category text="Business News"/>
+    </itunes:category>
+    <itunes:category text="Technology"/>
+    <lastBuildDate>Mon, 28 Dec 2026 09:20:00 +0800</lastBuildDate>
+
+    <item>
+      <title>EP03 | Anthropic 冲破 2 万亿、3090 纯汇编跑 Qwen4、AI 攻破银企直连与 BYD 硬刚美国禁令（12.25–12.28）</title>
+      <guid isPermaLink="false">industry-radar-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 09:20:00 +0800</pubDate>
+      <description><![CDATA[本期覆盖 2026 年 12 月 25 日—12 月 28 日全球六大行业核心热点：
+• 科技与 AI：Anthropic 市值冲破 2 万亿美元超越 Meta，多智能体互派任务引爆估值争议；6 年老卡 RTX 3090 靠纯汇编引擎 llm.asm 绕过 Linux 和 CUDA 跑阿里 Qwen4-35B 突破 300 tokens/s。
+• 商业与互联网：黑客借助 AI 攻破国内 50 余家支付机构银企直连端口；京东注资约 20 亿元纾困追觅，麦肯锡警示 AI 购物智能体重构电商流量。
+• 消费与零售：美国圣诞季零售大涨 5.7%，电子产品暴涨 18.4% 撑起大盘；工信部定调 2027「人工智能+三品」押注 AI 终端与银发经济。
+• 金融与宏观：全国财政工作会议明确 2027 扩大支出、提养老金与落育儿补贴；特朗普炮轰美联储，美国国债年付息突破 1.05 万亿美元。
+• 医疗与生命科学：17.7 万人 Medicare 真实世界研究显示 GLP-1 使老年肥胖群体睡眠呼吸暂停风险降 33%；AI 学术审计两个月标记超 1.3 万篇可疑论文。
+• 能源与制造：比亚迪登《60 Minutes》硬刚美国拟延至 2042 年禁令，特斯拉首辆私人 Cybercab 自行开进车主家；中国煤电占比历史性跌破 50%，工业机器人装机量占全球 58.7%。]]></description>
+      <enclosure url="https://sage-carbon.github.io/podcast/episodes/20261228.mp3" length="8373019" type="audio/mpeg"/>
+      <itunes:duration>00:08:43</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>EP02 | Claude Opus 5.6 与智能体监控漏洞、芯片法案 331:0、英伟达收购 Hugging Face 遇审查（12.21–12.24）</title>
+      <guid isPermaLink="false">industry-radar-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0800</pubDate>
+      <description><![CDATA[本期覆盖 2026 年 12 月 21 日—12 月 24 日全球六大行业热点：
+• 科技与 AI：Anthropic 发布 Claude Opus 5.6 登顶智能榜，却被独立评估机构 METR 揭出内部智能体监控漏洞；美国众议院 331 比 0 通过芯片出口管制现代化法案。
+• 商业与互联网：英伟达 129 亿美元收购 Hugging Face 遭遇美欧双重反垄断审查；谷歌删帖风波与亚马逊有限开放，AI 入口之争蔓延到交易环节。
+• 消费、金融、医疗与制造：中美延长贸易休战窗口、美国通胀与消费数据分化、全球供应链与新能源车格局新动向。]]></description>
+      <enclosure url="https://sage-carbon.github.io/podcast/episodes/20261224.mp3" length="5843948" type="audio/mpeg"/>
+      <itunes:duration>00:06:05</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>EP01 | Mistral 5 开源预览、美四州起诉前沿 AI、英伟达海外算力分成与全行业年末动向（12.14–12.20）</title>
+      <guid isPermaLink="false">industry-radar-20261221</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0800</pubDate>
+      <description><![CDATA[本期覆盖 2026 年 12 月 14 日—12 月 20 日全球六大行业热点：
+• 科技与 AI：Mistral 联合英伟达推出 Mistral 5 Nano 与 Flash 开源权重预览版；美国四州总检察长联合起诉多家前沿 AI 公司要求暂停新模型训练；英伟达被曝拟对海外云服务商改用保留所有权加收入分成模式。
+• 商业与全行业：字节跳动大模型业务年化收入突破 500 亿元，AI 竞争标准从模型能力全面转向商业变现与算力控制，以及日本央行、消费、医疗与制造领域一周核心动态。]]></description>
+      <enclosure url="https://sage-carbon.github.io/podcast/episodes/20261221.mp3" length="7855167" type="audio/mpeg"/>
+      <itunes:duration>00:08:11</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
