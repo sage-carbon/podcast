@@ -29,7 +29,25 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <itunes:category text="Technology"/>
-    <lastBuildDate>Mon, 28 Dec 2026 09:20:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:05:00 +0800</lastBuildDate>
+
+    <item>
+      <title>EP04 | 英伟达年跌28%与台积电涨价、全昇腾285B开源、外卖十条、零跑破百万与莫德纳暴涨751%（12.29–1.1）</title>
+      <guid isPermaLink="false">industry-radar-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 15:05:00 +0800</pubDate>
+      <description><![CDATA[本期覆盖 2026 年 12 月 29 日—2027 年 1 月 1 日全球六大行业核心热点：
+• 科技与 AI：中国电信开源全华为昇腾 910C 训练的 285B 模型 Xing4.1-Flash，摩尔线程发布 MTT S6000 与超节点 C256；英伟达 2026 年收跌约 28% 蒸发 1.3 万亿美元，台积电产能利用率逼近 97% 拟于 2027 年涨价 5%–10%。
+• 商业与互联网：市场监管总局发布《外卖平台补贴行为规范十条》，美团、淘宝闪购、京东集体响应但商家分摊待解；Robinhood Chain 上线不足两月 TVL 冲破 10 亿美元，加速美股代币化争夺。
+• 消费与零售：两部门印发 2027 年精准化“以旧换新”新政，皮卡、新购新能源车、家庭清洁机器人与适老改造入围；旧金山 AI 新贵引爆二手奢侈名表热潮，消费暴涨近 90%。
+• 金融与宏观：美联储 12 月纪要转鹰指向 2027 年再加息，标普 500 四连跌收官全年仅涨 6.1%；中国 12 月制造业 PMI 微升至 49.5%、非制造业重返 50.0% 临界点。
+• 医疗与生命科学：Moderna 凭个性化 mRNA 癌症疫苗全年暴涨 751% 登顶标普 500；FDA 正式终止全部新冠医疗器械紧急使用授权（EUA）。
+• 能源与制造：2026 中国造车新势力年终榜出炉，零跑首破百万大关、小米交付超 43 万台且机器人进厂 20 小时连折 3,294 个料箱；特斯拉推出 7.4MW 固态变压器 Powercore 并布局 Cybercab 自适应无线充电专利。]]></description>
+      <enclosure url="https://sage-carbon.github.io/podcast/episodes/20270101.mp3" length="6906818" type="audio/mpeg"/>
+      <itunes:duration>00:07:12</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 
     <item>
       <title>EP03 | Anthropic 冲破 2 万亿、3090 纯汇编跑 Qwen4、AI 攻破银企直连与 BYD 硬刚美国禁令（12.25–12.28）</title>
